@@ -1445,7 +1445,7 @@ function fmtD(s) {
   const inner = document.getElementById("ganttInner");
   const todayPct = pct("2026-12-25");
   const todayWeekIdx = 28; // Декабрь, 1-й квадратик
-  const todayLinePct = (todayWeekIdx + 2.5) / 44 * 100; // середина 3-го квадратика декабря
+  const todayLinePct = (todayWeekIdx + 3.15) / 44 * 100; // 4-й квадратик декабря, чуть дальше начала
 
   let html = `<div class="g-head-sticky">
   <div class="g-months">
@@ -1456,7 +1456,7 @@ function fmtD(s) {
   <div class="g-weeks">
     <div class="g-mlabel-spacer">Задача</div>
     <div class="g-dl-head" style="font-size:9px;padding:5px 10px"></div>
-    <div class="g-wlabels">${Array.from({length:44},(_,i)=>`<div class="g-w${i===30?' today-col':''}">${i%4+1}</div>`).join("")}</div>
+    <div class="g-wlabels">${Array.from({length:44},(_,i)=>`<div class="g-w${i===31?' today-col':''}">${i%4+1}</div>`).join("")}</div>
   </div>
   </div>`;
 
